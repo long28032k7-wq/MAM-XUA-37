@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>Thực đơn | Mâm Xưa</title>
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+  <body data-page="menu">
+    <div id="hdr"></div>
+    <main>
+      <section class="pg">
+        <div class="wrap">
+          <h1>Thực đơn</h1>
+          <p>Tìm theo tên, lọc theo loại món hoặc khoảng giá.</p>
+        </div>
+      </section>
+      <section class="wrap sec">
+        <div class="bar">
+          <input
+            aria-label="Tìm món"
+            id="q"
+            placeholder="Tìm món theo tên, ví dụ: nem, cá, chè"
+            type="search"
+          />
+          <select aria-label="Khoảng giá" id="price">
+            <option value="all">Mọi mức giá</option>
+            <option value="lo">Dưới 100.000đ</option>
+            <option value="mid">100.000đ – 200.000đ</option>
+            <option value="hi">Trên 200.000đ</option>
+          </select>
+          <select aria-label="Sắp xếp" id="sort">
+            <option value="def">Mặc định</option>
+            <option value="asc">Giá tăng dần</option>
+            <option value="desc">Giá giảm dần</option>
+          </select>
+        </div>
+        <div class="bar" id="chips"></div>
+        <p id="count" style="color: var(--mut)"></p>
+        <div class="grid" id="grid"></div>
+      </section>
+    </main>
+    <div id="ftr"></div>
+    <div aria-live="polite" id="toast" role="status"></div>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

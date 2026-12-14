@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>Đặt món online | Mâm Xưa</title>
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+  <body data-page="order">
+    <div id="hdr"></div>
+    <main>
+      <section class="pg">
+        <div class="wrap">
+          <h1>Đặt món online</h1>
+          <p>Chọn món, nhập địa chỉ và gửi đơn. Nhà hàng sẽ gọi xác nhận.</p>
+        </div>
+      </section>
+      <section class="wrap sec">
+        <div class="lay">
+          <div class="panel">
+            <h2>Chọn món</h2>
+            <div id="picker"></div>
+          </div>
+          <aside class="sum">
+            <h3>Giỏ hàng</h3>
+            <div id="cartBox"></div>
+            <form
+              class="fld"
+              id="orderForm"
+              novalidate=""
+              style="margin-top: 16px; display: grid; gap: 10px"
+            >
+              <h3 style="color: var(--gold2)">Thông tin giao hàng</h3>
+              <input
+                aria-label="Họ và tên"
+                name="name"
+                placeholder="Họ và tên"
+              />
+              <input
+                aria-label="Số điện thoại"
+                name="phone"
+                placeholder="Số điện thoại"
+                type="tel"
+              />
+            </form>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <div id="ftr"></div>
+    <div aria-live="polite" id="toast" role="status"></div>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
